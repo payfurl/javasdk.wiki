@@ -27,6 +27,7 @@ Publishing to Nexus repository will cause later auto-sync to Maven central. Norm
 ⚠️*Need to do this once if publishing from local machine*
 
 To publish to maven central, make sure to upload you GPG keys to one of the keys verifier.
+
 If you don't have GPG keys add them
 ```shell
 gpg --full-generate-key
