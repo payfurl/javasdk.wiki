@@ -5,7 +5,7 @@ Welcome to the PayFURL Java SDK wiki!
 https://central.sonatype.org/publish/publish-maven/#deployment
 
 ### Prerequisites
-1. Install Java (min v.8). Coretto from Amazon works fine.
+1. Install Java (min v.8). Coretto from Amazon works fine!!!!(https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html)
 2. Install Maven and make sure that it is accessible from Git Bash via `mvn` command.
 3. Execute the following commands to publish Java SDK manually.
 
